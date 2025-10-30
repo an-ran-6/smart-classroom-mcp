@@ -1,0 +1,2 @@
+[console_scripts]
+smart-classroom-mcp = smart_classroom_mcp.server:main

@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: smart-classroom-mcp
+Version: 1.0.0
+Summary: MCP server for Smart Classroom IoT devices
+Author: Smart Classroom
+Author-email: Your Name <your@email.com>
+Requires-Python: >=3.8
+Requires-Dist: paho-mqtt>=1.6.1
+Requires-Dist: mcp>=1.0.0
